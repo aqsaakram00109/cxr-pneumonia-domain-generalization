@@ -1,0 +1,4 @@
+model,auroc_internal,auroc_internal_viral,auroc_external,gap_auroc_matched,balacc_internal,balacc_external,gap_balacc,sens_external,spec_external
+resnet50,0.9801,0.9792,0.9809,-0.0017,0.9222,0.8999,0.0224,0.9881,0.8116
+densenet121,0.9861,0.9805,0.9542,0.0263,0.8756,0.8504,0.0252,0.9807,0.7202
+efficientnet_b0,0.9843,0.981,0.9544,0.0266,0.897,0.8326,0.0644,0.9859,0.6794

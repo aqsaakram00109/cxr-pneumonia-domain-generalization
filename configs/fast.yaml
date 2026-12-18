@@ -1,0 +1,15 @@
+# Fast GPU smoke/ablation configuration (2 models x 1 seed)
+profile: fast
+quick: false
+allow_cpu: false
+
+training:
+  models:
+    - resnet50
+    - efficientnet_b0
+  seeds:
+    - 42
+  epochs: 8
+  patience: 3
+
+output_dir: outputs_fast

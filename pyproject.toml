@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cxr-pneumonia-domain-generalization"
+version = "1.0.0"
+description = "Cross-dataset external validation, calibration, explainability, and few-shot adaptation for chest X-ray pneumonia detection."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Aqsa Akram", email = "aqsaakram00109@gmail.com"},
+]
+dependencies = [
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "matplotlib>=3.7",
+    "Pillow>=9.5",
+    "scikit-learn>=1.3",
+    "torch>=2.1",
+    "torchvision>=0.16",
+    "tqdm>=4.65",
+    "kagglehub>=0.2",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[project.scripts]
+cxr-dg-run = "scripts.run_pipeline:main"
+cxr-dg-eval = "scripts.evaluate_outputs:main"
+cxr-dg-diagrams = "scripts.generate_diagrams:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

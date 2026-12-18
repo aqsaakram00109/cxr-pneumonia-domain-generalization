@@ -1,0 +1,14 @@
+# Minimal end-to-end smoke test configuration
+profile: quick
+quick: true
+allow_cpu: true
+
+training:
+  models:
+    - resnet50
+  seeds:
+    - 42
+  epochs: 1
+  patience: 1
+
+output_dir: outputs_quick

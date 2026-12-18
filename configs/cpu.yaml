@@ -1,0 +1,17 @@
+# CPU-compatible lightweight configuration
+profile: cpu
+quick: false
+allow_cpu: true
+
+data:
+  image_size: 128
+
+training:
+  models:
+    - efficientnet_b0
+  seeds:
+    - 42
+  epochs: 6
+  patience: 3
+
+output_dir: outputs_cpu
